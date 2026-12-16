@@ -84,16 +84,21 @@ Add screenshots or a screen recording to `docs/` and link them here.
 ## Screenshots
 **Login**
 
-![Login](docs/login.png)
+![Login](<img width="1440" height="900" alt="login" src="https://github.com/user-attachments/assets/986d3bee-2c69-412a-93ba-b0c7d5e5371a" />
+)
 
 **Dashboard with statistics and progress**
 
-![Dashboard](docs/dashboard.png)
-![Dashboard](docs/updated_dashboard.png)
+![Dashboard](<img width="1440" height="900" alt="dashboard" src="https://github.com/user-attachments/assets/7a09322b-36c4-413d-b7d8-27865f5aad17" />
+)
+![Dashboard](<img width="1440" height="900" alt="updated_dashboard" src="https://github.com/user-attachments/assets/2c2c47db-3ab2-4a9c-814c-9e36e84b038a" />
+)
 **AI assistant suggesting a description and steps**
 
-![AI suggestions](docs/ai.png)
+![AI suggestions](<img width="1440" height="900" alt="ai" src="https://github.com/user-attachments/assets/7982d2c0-9941-4001-9b44-edbea7c5f550" />
+)
 
 **Search, filters and sorting**
 
-![Filters](docs/filters.png)
+![Filters](<img width="1440" height="900" alt="filters" src="https://github.com/user-attachments/assets/2d19ba3e-379f-4f03-8cc4-fb922bf3d94f" />
+)
