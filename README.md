@@ -2,7 +2,7 @@
 
 A full-stack task manager. Users register, manage tasks (priority, status, deadline, category), search/filter/sort them, see progress statistics, and use an AI assistant to write a task description and break the task into steps.
 
-**SyncSaS Technologies GitHub organization:** <!-- PASTE THE REAL LINK HERE, e.g. https://github.com/<org> -->
+**SyncSaS Technologies GitHub organization:** The link was not provided with the assignment. I will add it here as soon as it is shared.
 
 ## Features
 - Register / login with JWT auth; passwords hashed with bcrypt
