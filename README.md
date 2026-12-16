@@ -80,3 +80,20 @@ I confirm that this submission is my own independently implemented work. I used 
 
 ## Screenshots
 Add screenshots or a screen recording to `docs/` and link them here.
+
+## Screenshots
+**Login**
+
+![Login](docs/login.png)
+
+**Dashboard with statistics and progress**
+
+![Dashboard](docs/dashboard.png)
+![Dashboard](docs/updated_dashboard.png)
+**AI assistant suggesting a description and steps**
+
+![AI suggestions](docs/ai.png)
+
+**Search, filters and sorting**
+
+![Filters](docs/filters.png)
